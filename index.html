@@ -31,13 +31,12 @@
 <p class="tip">② 剩下的数字相加。用键盘输入答案，按「确认」。</p>
 <footer><span id="lives"></span><span>积分 <b id="balance">000</b></span></footer>
 <p id="status" role="status"></p>
-<div class="tip guide-end">③ 三条线索答对得 6 分，每多看一条少得 1 分。猜错三次后，在屏内依次点完 1–36 即可恢复；1 积分可跳过 1 格。
-<button id="begin">开始</button>
-</div>
+<p class="tip guide-end">③ 三条线索答对得 6 分，每多看一条少得 1 分。猜错三次后，在屏内依次点完 1–36 即可恢复；1 积分可跳过 1 格。</p>
 </div>
 <dialog id="modal" aria-labelledby="panel-title"><div id="content"></div></dialog>
 </div>
 <canvas id="idle-scene" height="12" aria-hidden="true"></canvas>
+<button id="begin" type="button">开始游戏</button>
 </div>
 </section>
 <section class="deck" aria-label="掌机按键">
@@ -56,7 +55,6 @@
 <div class="hardware-foot">
 <button id="theme" aria-label="切换配色">配色</button>
 <i aria-hidden="true"></i>
-<button type="button" id="idle-sign" title="拍走木牌" hidden></button>
 </div>
 </div>
 </section>
